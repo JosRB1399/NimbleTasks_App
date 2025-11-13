@@ -1,0 +1,64 @@
+:root{
+  --bg: #0f2756;
+  --card: #ffffff;
+  --accent: #4b6ef6;
+  --accent-2: #2bb673;
+  --muted: #6b7280;
+  --sidebar: #191970;
+  --sidebar-contrast: #10293f;
+  --radius: 12px;
+}
+
+/* Reset */
+*{box-sizing:border-box;margin:0;padding:0;font-family:Inter,system-ui,Arial,sans-serif}
+body{background:var(--bg);color:#0f1724;}
+
+/* Layout */
+.app-layout{display:flex;min-height:100vh}
+.sidebar{
+  width:260px;background:linear-gradient(180deg,var(--sidebar),var(--sidebar-contrast));
+  color:white;padding:28px;border-right:1px solid rgba(255,255,255,0.04);
+  display:flex;flex-direction:column;gap:18px
+}
+.brand{display:flex;align-items:center;gap:12px}
+.brand .logo{width:48px;height:48px;border-radius:50%;background:rgba(255,255,255,0.06);display:flex;align-items:center;justify-content:center;font-weight:700}
+.sidebar .profile{margin-top:18px}
+.nav{margin-top:24px;display:flex;flex-direction:column;gap:8px}
+.nav a{color:rgba(255,255,255,0.9);text-decoration:none;padding:10px;border-radius:8px}
+.nav a.active, .nav a:hover{background:rgba(255,255,255,0.05)}
+
+/* Main area */
+.main{
+  flex:1;padding:28px 32px;overflow:auto;
+}
+.header{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}
+.search{width:520px}
+.page-title{font-size:28px;margin-bottom:18px;color:#0b233d}
+
+/* Board */
+.board{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.column{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 8px 20px rgba(15,23,36,0.06)}
+.column h3{font-size:16px;margin-bottom:12px;color:#0b3350}
+.task-card{
+  background:linear-gradient(180deg, #fff, #fafcff);padding:12px;border-radius:10px;
+  box-shadow:0 4px 12px rgba(11,35,80,0.04);margin-bottom:10px;display:flex;flex-direction:column;gap:6px
+}
+.task-title{font-weight:600;color:#07314a}
+.task-meta{font-size:12px;color:var(--muted)}
+
+/* Add task panel (FormCraft style) */
+.form-card{background:var(--card);padding:20px;border-radius:12px;box-shadow:0 10px 30px rgba(11,35,80,0.06);max-width:640px}
+.form-row{display:flex;gap:12px;margin-bottom:12px}
+.input, select{width:100%;padding:10px;border-radius:8px;border:1px solid #e6eef8;background:#fbfdff}
+.btn{padding:10px 16px;border-radius:10px;border:0;color:white;background:var(--accent);cursor:pointer}
+.btn.secondary{background:var(--accent-2)}
+
+/* Responsive */
+@media (max-width: 1100px){
+  .board{grid-template-columns:repeat(2,1fr)}
+  .sidebar{display:none}
+}
+@media (max-width: 600px){
+  .board{grid-template-columns:1fr}
+  .search{width:100%}
+}

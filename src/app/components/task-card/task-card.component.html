@@ -1,0 +1,10 @@
+<div class="task-card">
+  <h4>{{ task.title }}</h4>
+
+  <div class="task-info">
+    <span class="assignee">👤 {{ task.assignee }}</span>
+    <span class="date">🕓 {{ task.creationDate | date: 'mediumDate' }}</span>
+  </div>
+
+  <span class="badge">{{ task.status }}</span>
+</div>

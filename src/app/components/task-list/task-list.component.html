@@ -1,0 +1,25 @@
+<div *ngIf="isLoading; else taskList" class="loading">
+  <p>Cargando tareas...</p>
+</div>
+
+<ng-template #taskList>
+  <div *ngIf="tasks.length > 0; else noTasks">
+    <div *ngFor="let task of tasks" class="task-card"
+      [ngClass]="{
+        'todo': task.status === 'To Do',
+        'inprogress': task.status === 'In Progress',
+        'completed': task.status === 'Completed',
+        'live': task.status === 'Live'
+      }">
+      <h3>{{ task.title }}</h3>
+      <p><strong>Asignado a:</strong> {{ task.assignee }}</p>
+      <p><strong>Estado:</strong> {{ task.status }}</p>
+      <p><strong>Completado:</strong> {{ task.completed ? '✅ Sí' : '❌ No' }}</p>
+      <p><strong>Fecha:</strong> {{ task.creationDate | date:'mediumDate' }}</p>
+    </div>
+  </div>
+
+  <ng-template #noTasks>
+    <p class="no-tasks">No hay tareas disponibles.</p>
+  </ng-template>
+</ng-template>

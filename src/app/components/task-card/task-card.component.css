@@ -1,0 +1,70 @@
+.task-card {
+  background-color: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 0.8rem;
+  margin-bottom: 0.8rem;
+  font-size: 0.9rem;
+  transition: transform 0.1s ease;
+}
+
+.task-card:hover {
+  transform: scale(1.02);
+}
+
+.task-header {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.4rem;
+}
+
+.task-header h4 {
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+.meta {
+  color: #4b5563;
+  margin: 0.2rem 0;
+}
+
+.meta-row {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 0.5rem;
+}
+
+.tag {
+  padding: 0.2rem 0.5rem;
+  border-radius: 6px;
+  font-size: 0.75rem;
+  color: #fff;
+  font-weight: 500;
+}
+
+.tag.urgent { background-color: #ef4444; }
+.tag.important { background-color: #f97316; }
+.tag.idea { background-color: #a855f7; }
+.tag.gtm { background-color: #3b82f6; }
+
+.status {
+  margin-top: 0.4rem;
+  color: #6b7280;
+  font-size: 0.8rem;
+}
+
+/* 👤 Responsable y fecha estilo Nifty */
+.meta p {
+  margin: 0.2rem 0;
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.85rem;
+  color: #374151;
+}
+
+.meta p:first-child {
+  color: #0b3a85; /* Responsable en azul */
+  font-weight: 500;
+}

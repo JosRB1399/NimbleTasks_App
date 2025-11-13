@@ -1,0 +1,65 @@
+<div class="board-wrapper">
+  <aside class="sidebar">
+    <div class="logo">🧠 NimbleTasks</div>
+    <nav class="menu">
+      <p class="section-title">PROJECTS</p>
+      <ul>
+        <li class="active">Nimble Internal Design</li>
+        <li>Agency Website 2.0</li>
+        <li>Demo Project</li>
+        <li>Mobile App</li>
+      </ul>
+      <p class="section-title">DIRECT MESSAGES</p>
+      <ul>
+        <li>👤 Josue Rubio</li>
+        <li>👤 Carlos Billadoni</li>
+        <li>👤 Rosa Levano</li>
+        <li>👤 Ana Bravo</li>
+      </ul>
+    </nav>
+  </aside>
+
+  <main class="board-content">
+    <header class="board-header">
+        <h2>Nimble Internal Design</h2>
+        <div class="actions">
+            <button class="btn secondary">Import</button>
+            <button class="btn primary">+ New Task List</button>
+        </div>
+        </header>
+
+    <section class="columns">
+      <div class="column">
+        <h3>📝 To Do</h3>
+        <app-task-card
+          *ngFor="let t of filterByEstado('To Do')"
+          [task]="t"
+        ></app-task-card>
+      </div>
+
+      <div class="column">
+        <h3>🚧 In Progress</h3>
+        <app-task-card
+          *ngFor="let t of filterByEstado('In Progress')"
+          [task]="t"
+        ></app-task-card>
+      </div>
+
+      <div class="column">
+        <h3>✅ Completed</h3>
+        <app-task-card
+          *ngFor="let t of filterByEstado('Completed')"
+          [task]="t"
+        ></app-task-card>
+      </div>
+
+      <div class="column">
+        <h3>🌐 Live</h3>
+        <app-task-card
+          *ngFor="let t of filterByEstado('Live')"
+          [task]="t"
+        ></app-task-card>
+      </div>
+    </section>
+  </main>
+</div>

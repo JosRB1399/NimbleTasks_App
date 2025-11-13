@@ -1,0 +1,45 @@
+.task-card {
+  padding: 1rem;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease;
+}
+
+.task-card:hover {
+  transform: scale(1.02);
+}
+
+.todo {
+  background-color: #ffe8e8;
+  border-left: 6px solid #ff4d4d;
+}
+
+.inprogress {
+  background-color: #fff8e1;
+  border-left: 6px solid #ffc107;
+}
+
+.completed {
+  background-color: #e8ffe8;
+  border-left: 6px solid #4caf50;
+}
+
+.live {
+  background-color: #e8f5ff;
+  border-left: 6px solid #2196f3;
+}
+
+.loading {
+  text-align: center;
+  font-weight: bold;
+  color: #333;
+  padding: 2rem;
+  font-size: 1.2rem;
+}
+
+.no-tasks {
+  text-align: center;
+  color: #777;
+  margin-top: 20px;
+}

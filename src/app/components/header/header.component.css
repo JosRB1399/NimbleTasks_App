@@ -1,0 +1,19 @@
+.header {
+  background: var(--primary);
+  color: #F5FBFF;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header a {
+  color: #F5FBFF;
+  text-decoration: none;
+  margin-left: 1rem;
+  font-weight: 500;
+}
+
+.header a.active {
+  text-decoration: underline;
+}

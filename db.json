@@ -1,0 +1,119 @@
+{
+  "tasks": [
+    { "id": 1, 
+    "title": "Diseñar landing page", 
+    "assignee": "Josué Rubio", 
+    "status": "To Do", 
+    "completed": false,
+    "creationDate": "2025-10-15T09:00:00Z" 
+  },
+    { "id": 2, 
+    "title": "Programar componente Navbar", 
+    "assignee": "Josué Rubio", 
+    "status": "In Progress", 
+    "completed": true,
+    "creationDate": "2025-10-16T09:30:00Z" 
+  },
+    { "id": 3, 
+    "title": "Testear módulo de login", 
+    "assignee": "Josué Rubio", 
+    "status": "Completed", 
+    "completed": false,
+    "creationDate": "2025-10-17T10:00:00Z"
+   },
+    { "id": 4, 
+    "title": "Subir versión 1.0 a staging", 
+    "assignee": "Josué Rubio", 
+    "status": "Live", 
+    "completed": true,
+    "creationDate": "2025-10-18T11:00:00Z" 
+  },
+
+    { "id": 5, 
+    "title": "Diseñar mockups de Dashboard", 
+    "assignee": "Carlos Billadoni", 
+    "status": "To Do", 
+    "completed": false,
+    "creationDate": "2025-10-15T12:00:00Z" 
+  },
+    { "id": 6, 
+    "title": "Revisar PR #42", 
+    "assignee": "Carlos Billadoni", 
+    "status": "In Progress", 
+    "completed": true,
+    "creationDate": "2025-10-16T11:30:00Z" 
+  },
+    { "id": 7, 
+    "title": "Actualizar guía de estilo", 
+    "assignee": "Carlos Billadoni", 
+    "status": "Completed",
+    "completed": false, 
+    "creationDate": "2025-10-17T14:00:00Z" 
+  },
+    { "id": 8, 
+    "title": "Publicar changelog semanal", 
+    "assignee": "Carlos Billadoni", 
+    "status": "Live", 
+    "completed": true,
+    "creationDate": "2025-10-18T16:00:00Z" 
+  },
+
+    { "id": 9, 
+    "title": "Configurar entorno local", 
+    "assignee": "Rosa Levano", 
+    "status": "To Do", 
+    "completed": false,
+    "creationDate": "2025-10-15T10:00:00Z" 
+  },
+    { "id": 10, 
+    "title": "Implementar API backend", 
+    "assignee": "Rosa Levano",
+     "status": "In Progress", 
+     "completed": true,
+     "creationDate": "2025-10-16T12:30:00Z" 
+    },
+    { "id": 11, 
+    "title": "Optimizar consultas SQL", 
+    "assignee": "Rosa Levano", 
+    "status": "Completed",
+    "completed": false, 
+    "creationDate": "2025-10-17T15:00:00Z"
+   },
+    { "id": 12, 
+    "title": "Desplegar servicio API", 
+    "assignee": "Rosa Levano", 
+    "status": "Live", 
+    "completed": false,
+    "creationDate": "2025-10-18T09:30:00Z" 
+  },
+
+    { "id": 13, 
+    "title": "Crear campaña de email marketing", 
+    "assignee": "Ana Gómez", 
+    "status": "To Do", 
+    "completed": true,
+    "creationDate": "2025-10-15T14:00:00Z" 
+  },
+    { "id": 14, 
+    "title": "Diseñar banners promocionales", 
+    "assignee": "Ana Gómez", 
+    "status": "In Progress", 
+    "completed": false,
+    "creationDate": "2025-10-16T15:30:00Z" 
+  },
+    { "id": 15, 
+    "title": "Analizar métricas de campaña pasada", 
+    "assignee": "Ana Gómez", 
+    "status": "Completed", 
+    "completed": true,
+    "creationDate": "2025-10-17T13:00:00Z" 
+  },
+    { "id": 16, 
+    "title": "Lanzar nueva campaña publicitaria", 
+    "assignee": "Ana Gómez", 
+    "status": "Live", 
+    "completed": false,
+    "creationDate": "2025-10-18T17:00:00Z" 
+  }
+  ]
+}

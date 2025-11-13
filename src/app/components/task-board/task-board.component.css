@@ -1,0 +1,131 @@
+/* ======= Layout general ======= */
+.board-wrapper {
+  display: flex;
+  height: 100vh;
+  background-color: #f5f7fb;
+  font-family: "Inter", system-ui, sans-serif;
+}
+
+/* ======= Sidebar ======= */
+.sidebar {
+  width: 250px;
+  background-color: #1d3360;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  padding: 1.5rem;
+}
+
+.sidebar .logo {
+  font-weight: 700;
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+}
+
+.sidebar .section-title {
+  color: #9ca3af;
+  font-size: 0.8rem;
+  margin-top: 1rem;
+  margin-bottom: 0.4rem;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar li {
+  padding: 0.4rem 0.6rem;
+  border-radius: 6px;
+  cursor: pointer;
+  color: #e5e7eb;
+}
+
+.sidebar li.active,
+.sidebar li:hover {
+  background-color: #1d2939;
+  color: #fff;
+}
+
+/* ======= Contenido principal ======= */
+.board-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+}
+
+/* ======= Encabezado ======= */
+.board-header {
+  background-color: #1F51FF; /* 🔵 Fondo azul oscuro */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  border-bottom: none; /* opcional: quita el borde gris */
+  color: #ffffff; /* 🔤 Texto blanco */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15); /* sombra suave */
+}
+
+.board-header h2 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #ffffff; /* 🔤 Texto blanco */
+}
+
+/* 🔹 Fondo azul solo para el título */
+.board-title {
+  background-color: #0b3a85;
+  color: #ffffff;
+  padding: 0.6rem 1rem;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+.actions .btn {
+  border: none;
+  border-radius: 6px;
+  padding: 0.4rem 1rem;
+  margin-left: 0.5rem;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+/* Botón principal: verde */
+.btn.primary {
+  background-color: #B3E5FC;
+  color: #191970;
+}
+
+/* Botón secundario: azul claro */
+.btn.secondary {
+  background-color: #0b3a85;
+  color: #fff;
+}
+
+/* ======= Columnas ======= */
+.columns {
+  display: flex;
+  flex: 1;
+  gap: 1rem;
+  padding: 1rem 2rem;
+  overflow-x: auto;
+}
+
+.column {
+  background-color: #fff;
+  border-radius: 10px;
+  flex: 1;
+  min-width: 280px;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.column h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
